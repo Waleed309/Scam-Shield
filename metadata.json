@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "Check suspicious messages and links offline, review safety steps, and follow guided recovery playbooks after a hack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
